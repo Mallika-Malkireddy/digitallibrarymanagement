@@ -7,7 +7,7 @@ export const resources = [
     description:
       "A modern introduction to cybersecurity concepts including network security, encryption, ethical hacking and cyber defense.",
     image:
-      "https://covers.openlibrary.org/b/isbn/9780071777806-L.jpg",
+      "https://cdn.prod.website-files.com/63a71c562e3ccbc6f6a40f0f/67b98625472de816d0951c58_65bcbb02d38aec8f6ce1f1ab_L%2526D_Cyber%2526ITSecurity_Hero.png",
     source:
       "https://openlibrary.org/isbn/9780071777806",
     content:
